@@ -1,0 +1,65 @@
+{
+  "manifest_version": 3,
+  "name": "Do or Dies: Ghosts, Tabs & Afterlives",
+  "short_name": "Do or Dies",
+  "version": "0.1.0",
+  "description": "A little haunting for the tabs you've left behind.",
+  "permissions": [
+    "tabs",
+    "storage",
+    "alarms",
+    "scripting"
+  ],
+  "host_permissions": [
+    "http://*/*",
+    "https://*/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Do or Dies",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "assets/icons/gate-16.png",
+      "32": "assets/icons/gate-32.png",
+      "48": "assets/icons/gate-48.png",
+      "128": "assets/icons/gate-128.png"
+    }
+  },
+  "commands": {
+    "revive-tab": {
+      "suggested_key": {
+        "default": "Alt+R",
+        "mac": "Alt+R"
+      },
+      "description": "Summon the fairy godmother"
+    },
+    "close-tab": {
+      "suggested_key": {
+        "default": "Alt+D",
+        "mac": "Alt+D"
+      },
+      "description": "Summon the Grim Reaper"
+    }
+  },
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "assets/sheet.png",
+        "assets/cat.png",
+        "assets/hat.png"
+      ],
+      "matches": [
+        "http://*/*",
+        "https://*/*"
+      ]
+    }
+  ],
+  "icons": {
+    "16": "assets/icons/gate-16.png",
+    "32": "assets/icons/gate-32.png",
+    "48": "assets/icons/gate-48.png",
+    "128": "assets/icons/gate-128.png"
+  }
+}

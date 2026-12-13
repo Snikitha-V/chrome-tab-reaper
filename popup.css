@@ -1,0 +1,81 @@
+:root{color-scheme:dark;--ink:#f2e2c7;--muted:#c3aa96;--gold:#d8ad69;--preview-smoke:0;--preview-saturation:100%;font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:#130d11}*{box-sizing:border-box}body{width:600px;height:500px;margin:0;overflow:hidden;position:relative;background:#130d11}.scene{position:absolute;inset:0;overflow:hidden;pointer-events:none}.landscape{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,8,11,.22),rgba(12,8,11,.16)),url('assets/graveyard.png') center bottom/cover no-repeat;filter:saturate(100%);transition:filter .3s}.mist{position:absolute;inset:0;background:radial-gradient(ellipse at 24% 86%,rgba(222,202,206,.58),transparent 60%),radial-gradient(ellipse at 85% 95%,rgba(209,186,200,.38),transparent 58%);opacity:0;transition:opacity .35s}.landscape{filter:saturate(var(--preview-saturation))}.mist{opacity:var(--preview-smoke)}.frame{position:absolute;inset:10px;border:1px solid #a57a43;border-radius:10px;box-shadow:inset 0 0 0 3px #171012,inset 0 0 0 4px #694d30;display:flex;flex-direction:column;padding:13px 19px 10px}.frame::before,.frame::after{content:'❧';position:absolute;color:#c19a60;font-size:34px;line-height:1;top:0;left:4px;opacity:.8;pointer-events:none}.frame::after{left:auto;right:4px;transform:scaleX(-1)}header{display:flex;justify-content:center;align-items:center;gap:20px;text-align:center;height:62px;flex:none}.flourish{color:#bc945c;font-size:23px}.mirror{display:inline-block;transform:scaleX(-1)}h1,h2,p{margin:0}h1{font-size:34px;line-height:1;font-weight:400;letter-spacing:-1px}header p{margin-top:3px;font-size:13px;font-style:italic;color:#d9c5ab}main{display:grid;grid-template-columns:1fr 1fr;min-height:0;flex:1;margin-top:14px}.graveyard{padding:0 18px 0 1px;min-width:0}.settings{border-left:1px solid #7f5f3c;padding-left:20px;min-width:0}h2{font-size:20px;font-weight:600;line-height:1.1}.graveyard h2{font-size:17px;letter-spacing:1.1px;font-weight:700}.subtitle{font-size:14px;font-style:italic;margin-top:4px;color:#dcc8b4}.ghost-count{display:flex;gap:5px;align-items:center;font-size:13px;margin:14px 0 10px}.ghost-count span:first-child{font-size:18px}.ghost-count strong{font-weight:600}#ghosts{display:grid;gap:5px}.empty{font-size:12px;line-height:1.45;color:#d6c4b6;background:#1d1419bd;border:1px solid #5c4544;padding:11px;border-radius:6px}.ghost-row{min-width:0;display:flex;gap:10px;align-items:center;padding:7px 9px;background:#20171bcf;border:1px solid #675149;border-radius:6px;height:48px}.row-icon{font-size:19px;color:#d4b98c}.ghost-row div{min-width:0}.ghost-row strong,.ghost-row small{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.ghost-row strong{font-size:12px}.ghost-row small{font-size:11px;color:#c5ac9d;margin-top:3px}.pagination{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:6px;font-size:11px}.pagination[hidden]{display:none}.pagination button{width:25px;height:23px;padding:0;color:var(--ink);font:18px Georgia;background:#291d20;border:1px solid #806243;border-radius:4px;cursor:pointer}.pagination button:disabled{opacity:.35;cursor:default}form{margin-top:15px}label,legend{font-size:13px}.time-label{display:flex;align-items:center;gap:7px;white-space:nowrap}.time-label input{width:66px;margin-left:auto;background:#251a1d;color:var(--ink);border:1px solid #806a60;border-radius:5px;padding:5px;font:14px Georgia}fieldset{border:0;padding:0;margin:15px 0 13px;min-width:0}legend{margin-bottom:7px;font-weight:600}.visitors{display:flex;gap:6px}.visitor{position:relative;flex:1;min-width:0;cursor:pointer}.visitor input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}.visitor-card{height:65px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;border:1px solid #735b54;border-radius:7px;background:#21171cbd;color:#ead9c5;font-size:12px}.visitor-icon{font-family:system-ui;font-size:22px;line-height:1.1}.visitor input:checked+.visitor-card{border:2px solid #e6bd78;background:#372621d9}.visitor input:focus-visible+.visitor-card{outline:2px solid #f8dfa8;outline-offset:2px}.range-label{display:grid;grid-template-columns:76px 1fr 35px;align-items:center;gap:5px;margin:10px 0;font-weight:600}.range-label input{width:100%;accent-color:#dab379}.range-label output{text-align:right;font-size:11px;font-weight:400;color:#e4cfb5}.save{width:100%;height:38px;margin-top:11px;border:1px solid #e5bf81;border-radius:22px;background:linear-gradient(#efd092,#c99852);box-shadow:inset 0 0 0 2px #6c4a29;color:#24150f;display:flex;align-items:center;justify-content:space-around;cursor:pointer}.save em{font-family:'Snell Roundhand','Apple Chancery',cursive;font-size:21px;font-weight:600}.save span{font-size:20px;opacity:.7}.save:hover{filter:brightness(1.09)}#status{font-size:11px;text-align:center;color:#ead6b9;min-height:13px;margin-top:4px}footer{display:flex;justify-content:space-between;align-items:center;gap:8px;border-top:1px solid #89683e;padding-top:9px;color:#e4d0ba;font-size:11px;white-space:nowrap}footer a{color:#e3c599}kbd{font:10px Georgia,serif;border:1px solid #a37f55;border-radius:3px;padding:2px 4px;color:#f1dfc8}a:hover{text-decoration:none}:focus-visible{outline:2px solid #f4d18c;outline-offset:2px}@media(prefers-reduced-motion:reduce){.landscape,.mist{transition:none}}
+/* Storybook styling, scaled to fit Chrome's popup size limits. */
+body { font-family: Baskerville, Georgia, 'Times New Roman', serif; }
+.frame { inset: 6px; border: 1px solid #c09b64; border-radius: 18px; box-shadow: inset 0 0 0 3px #1a1115, inset 0 0 0 4px #7d5b37; padding: 12px 22px 10px; }
+.frame::before,.frame::after { content: none; }
+.ornament { position:absolute; z-index:2; width:88px; height:88px; background:url('assets/corner.png') top left / contain no-repeat; pointer-events:none; }
+.top-left { top:0; left:0; } .top-right { top:0; right:0; transform:scaleX(-1); } .bottom-left { bottom:0; left:0; transform:scaleY(-1); } .bottom-right { bottom:0; right:0; transform:scale(-1); }
+header { height: 68px; gap: 20px; }
+header h1 { font-family: Baskerville, Georgia, serif; font-size: 41px; letter-spacing:0; line-height:.93; }
+header p { font-family:Baskerville, Georgia, serif; font-size:15px; margin-top:5px; }
+.flourish { font-family: Georgia,serif; font-size:19px; color:#bb9156; }
+main { grid-template-columns: 1fr 1fr; margin-top:9px; }
+.graveyard { padding:0 18px 0 4px; }
+.settings { padding-left:19px; border-color:#aa824d; }
+h2,.graveyard h2 { font-family:Baskerville,Georgia,serif; font-size:19px; font-weight:600; letter-spacing:0; }
+.graveyard h2 { font-size:19px; letter-spacing:.7px; }
+.subtitle { font-size:15px; margin-top:3px; }
+.ghost-count { margin:11px 0 8px; font-size:14px; gap:5px; }
+.count-ghost { width:23px; height:25px; object-fit:contain; }
+.empty,.ghost-row { background:#24191da8; }
+.empty { font-size:12px; }
+form { margin-top:12px; }
+label,legend { font-family:Baskerville,Georgia,serif; font-size:14px; }
+.time-label input { font-family:Baskerville,Georgia,serif; font-size:15px; }
+fieldset { margin:12px 0 13px; } legend { margin-bottom:7px; font-size:15px; }
+.visitor-card { height:72px; position:relative; font-family:Baskerville,Georgia,serif; font-size:13px; gap:1px; border-radius:8px; }
+.visitor-card::after { content:''; position:absolute; right:7px; top:6px; width:7px; height:7px; border-radius:50%; border:1px solid #a68b77; }
+.visitor input:checked+.visitor-card::after { border-color:#e9be75; box-shadow:inset 0 0 0 2px #271c1b; background:#e9be75; }
+.visitor-icon { display:block; width:39px; height:41px; object-fit:contain; }
+.range-label { grid-template-columns:72px 1fr 34px; margin:9px 0; font-size:14px; }
+.range-label output { font-size:12px; }
+.save { margin-top:14px; height:38px; }
+.save em { font-family:'Snell Roundhand','Apple Chancery',cursive; font-size:22px; }
+.button-engraving { font-family:Georgia,serif; font-size:29px!important; line-height:1; }
+footer { font-family:Baskerville,Georgia,serif; font-size:11px; padding:8px 3px 0; }
+body { width:720px; height:480px; }
+.frame { padding-left:27px; padding-right:27px; }
+header { height:68px; }
+.graveyard { padding-right:20px; }
+.settings { padding-left:23px; }
+.visitor-card { height:70px; }
+.visitor-icon[src*="cat"], .visitor-icon[src*="hat"] { mix-blend-mode:screen; filter:brightness(1.5); }
+footer { margin:0 10px; }
+/* Keep shortcut labels clear of the decorative bottom corners and frame. */
+footer { position:relative; z-index:3; margin:0 28px 6px; padding:8px 4px 0; gap:12px; }
+footer > span, footer > a { flex:0 0 auto; }
+
+/* Only the graveyard list scrolls; settings remain in place. */
+.graveyard { display:flex; flex-direction:column; min-height:0; }
+#ghosts { min-height:0; overflow-y:auto; overscroll-behavior:contain; padding-right:4px; scrollbar-color:#b18d60 #25191d; scrollbar-width:thin; }
+.ghost-row { width:100%; flex:none; text-align:left; color:inherit; font-family:inherit; cursor:pointer; }
+.ghost-row:hover { border-color:#e6bd78; background:#382822e8; }
+.ghost-row:focus-visible { outline:2px solid #f4d18c; outline-offset:-2px; }
+/* Fine bookplate ornaments from the approved reference. */
+header .flourish { width:58px; height:18px; flex:none; font-size:0; background:url('assets/flourish.svg') center / contain no-repeat; opacity:.9; }
+header .flourish.mirror { transform:scaleX(-1); }
+.graveyard h2, .settings > h2 { display:flex; align-items:center; gap:10px; white-space:nowrap; }
+.graveyard h2::after, .settings > h2::after { content:''; flex:1; min-width:14px; height:1px; background:linear-gradient(90deg,#c79b62,#80603b 80%,transparent); }
+.settings { position:relative; }
+.settings::before, .settings::after { content:'✣'; position:absolute; left:-5px; color:#c99b5b; font-family:Georgia,serif; font-size:10px; line-height:1; pointer-events:none; }
+.settings::before { top:-3px; } .settings::after { bottom:-3px; }
+/* A more substantial storybook wordmark and balanced engraved flourishes. */
+header h1 { font-family: Baskerville, Georgia, 'Times New Roman', serif; font-weight: 700; letter-spacing: -.35px; text-shadow: 0 1px 0 rgba(80,45,28,.38); }
+header .flourish { width: 67px; height: 21px; opacity: 1; }
+
+/* Align the shortcuts as three balanced groups with engraved dividers. */
+footer { display:grid; grid-template-columns:1fr 12px 1fr 12px 1fr; align-items:center; column-gap:7px; margin:0 25px 6px; padding:8px 4px 0; }
+footer .shortcut { display:flex; align-items:center; justify-content:center; gap:5px; min-width:0; white-space:nowrap; }
+footer .shortcut kbd { display:inline-flex; align-items:center; justify-content:center; min-height:18px; line-height:1; }
+footer .plus { color:#d4b995; }
+footer .footer-divider { height:21px; display:flex; justify-content:center; align-items:center; color:#c99b5b; font-size:10px; position:relative; }
+footer .footer-divider::before { content:''; position:absolute; width:1px; height:100%; background:linear-gradient(transparent,#ad8756,transparent); z-index:-1; }
+footer #shortcuts { justify-self:center; white-space:nowrap; }
+
+/* Graveyard bulk action, matching the approved engraved preview. */
+.kill-all { margin-left:auto; display:flex; align-items:center; gap:7px; color:#d8ad69; }
+.kill-flourish { width:37px; height:15px; object-fit:contain; }
+.kill-all em { font:italic 15px Baskerville, Georgia, serif; white-space:nowrap; }
+#kill-all { border:1px solid #c09b64; border-radius:6px; background:#24191dcc; padding:4px 6px; font-size:14px; line-height:1; cursor:pointer; }
+#kill-all:hover:not(:disabled) { background:#493326; }
+#kill-all:disabled { opacity:.4; cursor:default; }

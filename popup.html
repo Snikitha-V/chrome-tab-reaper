@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Do or Dies</title><link rel="stylesheet" href="popup.css"></head>
+<body>
+<div class="scene" aria-hidden="true"><div class="landscape"></div><div class="mist"></div></div>
+<div class="frame">
+  <div class="ornament top-left" aria-hidden="true"></div><div class="ornament top-right" aria-hidden="true"></div><div class="ornament bottom-left" aria-hidden="true"></div><div class="ornament bottom-right" aria-hidden="true"></div>
+  <header><div class="flourish" aria-hidden="true">❧</div><div><h1>Do or Dies</h1><p>Ghosts, Tabs &amp; Afterlives</p></div><div class="flourish mirror" aria-hidden="true">❧</div></header>
+  <main>
+    <section class="graveyard" aria-labelledby="graveyard-heading">
+      <h2 id="graveyard-heading">THE GRAVEYARD</h2><p class="subtitle">Tabs haunting you</p>
+      <div class="ghost-count"><img class="count-ghost" src="assets/sheet.png" alt=""> <strong id="count">–</strong> <span id="count-label">ghosts</span><div class="kill-all"><img src="assets/flourish.svg" alt="" class="kill-flourish"><em>Kill all</em><button id="kill-all" type="button" aria-label="Close all haunted tabs" disabled>💀🗡️</button></div></div>
+      <div id="ghosts" aria-live="polite"><p class="empty">Checking for spirits…</p></div>
+
+    </section>
+    <section class="settings" aria-labelledby="settings-heading">
+      <h2 id="settings-heading">Haunting settings</h2>
+      <form id="settings">
+        <label class="time-label" for="minutes"><span>Haunt after</span><input id="minutes" type="number" min="0.1" max="10080" step="0.1" required><span>minutes</span></label>
+        <fieldset><legend>Ghostly visitor</legend><div class="visitors">
+          <label class="visitor"><input type="radio" name="style" value="sheet"><span class="visitor-card"><img class="visitor-icon" src="assets/sheet.png" alt=""><span>Sheet</span></span></label>
+          <label class="visitor"><input type="radio" name="style" value="cat"><span class="visitor-card"><img class="visitor-icon" src="assets/cat.png" alt=""><span>Cat</span></span></label>
+          <label class="visitor"><input type="radio" name="style" value="scrooge"><span class="visitor-card"><img class="visitor-icon" src="assets/hat.png" alt=""><span>Scrooge</span></span></label>
+        </div></fieldset>
+        <label class="range-label" for="smoke"><span>Smoke</span><input id="smoke" type="range" min="0" max="100"><output id="smoke-value" for="smoke"></output></label>
+        <label class="range-label" for="saturation"><span>Saturation</span><input id="saturation" type="range" min="0" max="100"><output id="saturation-value" for="saturation"></output></label>
+        <button class="save" type="submit"><span class="button-engraving" aria-hidden="true">⌁</span><em>Save settings</em><span class="button-engraving mirror" aria-hidden="true">⌁</span></button>
+        <p id="status" role="status"></p>
+      </form>
+    </section>
+  </main>
+  <footer><span class="shortcut"><kbd>Option</kbd><span class="plus">+</span><kbd>R</kbd><span>revive tab</span></span><span class="footer-divider" aria-hidden="true">✧</span><span class="shortcut"><kbd>Option</kbd><span class="plus">+</span><kbd>D</kbd><span>close tab</span></span><span class="footer-divider" aria-hidden="true">✧</span><a href="chrome://extensions/shortcuts" id="shortcuts">Shortcut settings ↗</a></footer>
+</div><script src="popup.js"></script></body></html>

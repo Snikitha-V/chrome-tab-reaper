@@ -1,0 +1,2 @@
+/* A filter on the root affects page rendering but does not intercept input. */
+html.dod-haunted { filter: saturate(var(--dod-saturation, 45%)) !important; }
