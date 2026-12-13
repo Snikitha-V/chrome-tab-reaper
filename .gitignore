@@ -1,2 +1,3 @@
 # Keep project notes and documentation local
 *.md
+!/README.md
